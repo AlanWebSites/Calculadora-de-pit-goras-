@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora del teordema de pitagoras</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <p>Calculadora del teorema de pitagoras</p>
+    <script>
+var a = Number(prompt("Cuanto vale A?"));
+var b = Number(prompt("Cuanto vale B?"));
+var a2 = a*a;
+var b2 = b*b;
+var ab = a2 +b2;
+var sab = ab;
+var res = Math.sqrt(sab)
+var res = res.toFixed(3)
+
+alert("C vale: " + res);
+alert("El procedimiento estara mas adelante");
+</script>
+<div align ="center">
+<script>
+document.write("c² = a² + b²"+"<br>");
+document.write("c² = "+a+"² + "+b+"²"+"<br>");
+document.write("c² = "+a2+" + "+b2+"<br>");
+document.write("c² =  √"+sab+"<br>");
+document.write("c² = "+res+"<br>");
+</script>
+<style>
+    p{
+        font-family: "Pumpiller font";
+        font-size: 30px;
+    }
+body{
+background-color: blueviolet;
+margin-top:10%;
+color:aquamarine;
+}
+
+    div{
+        padding:30px;
+        border-radius:30px;
+        background:linear-gradient(purple,blue);
+        box-shadow:7px 7px 7px rgb(176, 0, 176);
+        font-family:"Oswald";
+    }
+</style>
+</div>
+</body>
+</html>
